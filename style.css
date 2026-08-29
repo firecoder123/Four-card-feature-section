@@ -191,3 +191,58 @@ img {
     min-height: 210px;
   }
 }
+
+/* Accessibility: skip link (visually hidden but visible on keyboard focus) */
+.skip-link {
+  position: absolute;
+  left: -999px;
+  top: auto;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}
+
+.skip-link:focus,
+.skip-link:active {
+  position: static;
+  width: auto;
+  height: auto;
+  clip: auto;
+  margin: 8px 16px;
+  padding: 8px 12px;
+  background: var(--card-bg);
+  color: var(--text);
+  border-radius: 6px;
+  box-shadow: 0 6px 12px rgba(0,0,0,0.08);
+  z-index: 9999;
+}
+
+/* Subtle interactive states for cards */
+.card {
+  transition: transform 180ms ease, box-shadow 180ms ease;
+}
+
+.card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 26px 36px var(--shadow);
+}
+
+/* Make keyboard focus visible on cards (tabindex="0" added to articles) */
+.card:focus-visible {
+  transform: translateY(-6px);
+  outline: 3px solid rgba(84, 158, 242, 0.9);
+  outline-offset: 3px;
+  box-shadow: 0 26px 36px var(--shadow);
+}
+
+/* Respect user's preference for reduced motion */
+@media (prefers-reduced-motion: reduce) {
+  .card,
+  .card:hover,
+  .card:focus-visible {
+    transform: none;
+    transition: none;
+  }
+}
