@@ -1,17 +1,33 @@
 <!DOCTYPE html>
 <html lang="en">
   <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png" />
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+
     <title>Frontend Mentor | Four card feature section</title>
+    <meta name="description" content="Reliable, efficient delivery — Powered by Technology. Four feature cards showcasing our AI-powered tools." />
+
+    <!-- Social / link previews -->
+    <meta property="og:title" content="Reliable, efficient delivery — Powered by Technology" />
+    <meta property="og:description" content="Our AI-powered tools use millions of project data points to help ensure your project's success." />
+    <meta property="og:type" content="website" />
+    <!-- Optional: add a real image URL for better previews -->
+    <!-- <meta property="og:image" content="https://yourdomain.com/images/og-image.png" /> -->
+    <meta name="twitter:card" content="summary_large_image" />
+
+    <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png" />
+
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@200;400;600&display=swap" rel="stylesheet" />
+
     <link rel="stylesheet" href="./style.css" />
   </head>
   <body>
-    <main class="page">
+    <!-- Skip link for keyboard users -->
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <main id="main" class="page" role="main">
       <header class="intro">
         <h1>
           <span>Reliable, efficient delivery</span>
@@ -24,36 +40,37 @@
       </header>
 
       <section class="cards" aria-label="Features overview">
-        <article class="card supervisor">
+        <article class="card supervisor" tabindex="0">
           <div class="card__content">
             <h2>Supervisor</h2>
             <p>Monitors activity to identify project roadblocks</p>
           </div>
-          <img src="./images/icon-supervisor.svg" alt="Supervisor icon" />
+          <!-- Decorative icon: hidden from assistive tech -->
+          <img src="./images/icon-supervisor.svg" alt="" aria-hidden="true" width="58" height="58" loading="lazy" />
         </article>
 
-        <article class="card team-builder">
+        <article class="card team-builder" tabindex="0">
           <div class="card__content">
             <h2>Team Builder</h2>
             <p>Scans our talent network to create the optimal team for your project</p>
           </div>
-          <img src="./images/icon-team-builder.svg" alt="Team Builder icon" />
+          <img src="./images/icon-team-builder.svg" alt="" aria-hidden="true" width="58" height="58" loading="lazy" />
         </article>
 
-        <article class="card karma">
+        <article class="card karma" tabindex="0">
           <div class="card__content">
             <h2>Karma</h2>
             <p>Regularly evaluates our talent to ensure quality</p>
           </div>
-          <img src="./images/icon-karma.svg" alt="Karma icon" />
+          <img src="./images/icon-karma.svg" alt="" aria-hidden="true" width="58" height="58" loading="lazy" />
         </article>
 
-        <article class="card calculator">
+        <article class="card calculator" tabindex="0">
           <div class="card__content">
             <h2>Calculator</h2>
             <p>Uses data from past projects to provide better delivery estimates</p>
           </div>
-          <img src="./images/icon-calculator.svg" alt="Calculator icon" />
+          <img src="./images/icon-calculator.svg" alt="" aria-hidden="true" width="58" height="58" loading="lazy" />
         </article>
       </section>
     </main>
